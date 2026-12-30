@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "padel-ball-gaps"
+version = "0.1.0"
+description = "Fill the frames where a padel ball can't be seen, with an error for every filled position"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Muhammad Shakaib Arsalan" }]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+draw = ["pillow>=10.1"]
+test = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools]
+packages = ["padel_ball_gaps"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
