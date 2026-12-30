@@ -1,0 +1,1366 @@
+{
+ "women": {
+  "after": {
+   "1": {
+    "cases": 4765,
+    "touched": 0.41,
+    "line by frame number": {
+     "all": {
+      "median": 2.8,
+      "mean": 5.4,
+      "within_ball": 83.8
+     },
+     "in the air": {
+      "median": 1.6,
+      "mean": 2.8,
+      "within_ball": 95.3
+     },
+     "touched": {
+      "median": 6.8,
+      "mean": 9.1,
+      "within_ball": 66.9
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 1.5,
+      "mean": 3.8,
+      "within_ball": 90.4
+     },
+     "in the air": {
+      "median": 1.1,
+      "mean": 1.3,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 5.4,
+      "mean": 7.4,
+      "within_ball": 76.3
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 1.8,
+      "mean": 4.0,
+      "within_ball": 88.8
+     },
+     "in the air": {
+      "median": 0.9,
+      "mean": 1.1,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 6.2,
+      "mean": 8.3,
+      "within_ball": 72.3
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 1.2,
+      "mean": 3.3,
+      "within_ball": 91.2
+     },
+     "in the air": {
+      "median": 0.7,
+      "mean": 1.1,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 3.7,
+      "mean": 6.5,
+      "within_ball": 78.4
+     }
+    }
+   },
+   "2": {
+    "cases": 4663,
+    "touched": 0.47,
+    "line by frame number": {
+     "all": {
+      "median": 4.2,
+      "mean": 7.6,
+      "within_ball": 76.4
+     },
+     "in the air": {
+      "median": 2.6,
+      "mean": 3.9,
+      "within_ball": 93.5
+     },
+     "touched": {
+      "median": 8.5,
+      "mean": 11.7,
+      "within_ball": 57.4
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 2.5,
+      "mean": 5.4,
+      "within_ball": 85.4
+     },
+     "in the air": {
+      "median": 1.9,
+      "mean": 2.1,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 6.1,
+      "mean": 9.2,
+      "within_ball": 69.2
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 2.3,
+      "mean": 5.0,
+      "within_ball": 85.1
+     },
+     "in the air": {
+      "median": 1.0,
+      "mean": 1.4,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 6.6,
+      "mean": 9.1,
+      "within_ball": 68.5
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 1.5,
+      "mean": 4.0,
+      "within_ball": 89.3
+     },
+     "in the air": {
+      "median": 0.8,
+      "mean": 1.3,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 3.8,
+      "mean": 7.0,
+      "within_ball": 77.3
+     }
+    }
+   },
+   "3": {
+    "cases": 4552,
+    "touched": 0.53,
+    "line by frame number": {
+     "all": {
+      "median": 5.8,
+      "mean": 10.1,
+      "within_ball": 68.0
+     },
+     "in the air": {
+      "median": 3.7,
+      "mean": 5.0,
+      "within_ball": 89.5
+     },
+     "touched": {
+      "median": 10.2,
+      "mean": 14.7,
+      "within_ball": 49.0
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 3.9,
+      "mean": 7.8,
+      "within_ball": 79.6
+     },
+     "in the air": {
+      "median": 2.9,
+      "mean": 3.1,
+      "within_ball": 99.7
+     },
+     "touched": {
+      "median": 7.2,
+      "mean": 11.8,
+      "within_ball": 61.9
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 2.8,
+      "mean": 6.4,
+      "within_ball": 80.0
+     },
+     "in the air": {
+      "median": 1.2,
+      "mean": 1.6,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 7.5,
+      "mean": 10.6,
+      "within_ball": 62.4
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 1.9,
+      "mean": 4.8,
+      "within_ball": 87.0
+     },
+     "in the air": {
+      "median": 1.0,
+      "mean": 1.5,
+      "within_ball": 99.8
+     },
+     "touched": {
+      "median": 4.2,
+      "mean": 7.8,
+      "within_ball": 75.7
+     }
+    }
+   },
+   "5": {
+    "cases": 4382,
+    "touched": 0.63,
+    "line by frame number": {
+     "all": {
+      "median": 8.8,
+      "mean": 15.0,
+      "within_ball": 55.1
+     },
+     "in the air": {
+      "median": 5.8,
+      "mean": 6.9,
+      "within_ball": 81.1
+     },
+     "touched": {
+      "median": 13.2,
+      "mean": 19.8,
+      "within_ball": 39.6
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 7.7,
+      "mean": 13.6,
+      "within_ball": 63.5
+     },
+     "in the air": {
+      "median": 5.7,
+      "mean": 6.1,
+      "within_ball": 92.1
+     },
+     "touched": {
+      "median": 10.9,
+      "mean": 18.1,
+      "within_ball": 46.5
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 4.3,
+      "mean": 9.3,
+      "within_ball": 70.9
+     },
+     "in the air": {
+      "median": 1.6,
+      "mean": 2.1,
+      "within_ball": 99.7
+     },
+     "touched": {
+      "median": 9.1,
+      "mean": 13.6,
+      "within_ball": 53.7
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 2.9,
+      "mean": 7.0,
+      "within_ball": 79.9
+     },
+     "in the air": {
+      "median": 1.3,
+      "mean": 2.1,
+      "within_ball": 98.5
+     },
+     "touched": {
+      "median": 5.3,
+      "mean": 9.9,
+      "within_ball": 68.8
+     }
+    }
+   },
+   "8": {
+    "cases": 4135,
+    "touched": 0.74,
+    "line by frame number": {
+     "all": {
+      "median": 16.6,
+      "mean": 25.3,
+      "within_ball": 25.5
+     },
+     "in the air": {
+      "median": 12.3,
+      "mean": 12.9,
+      "within_ball": 34.8
+     },
+     "touched": {
+      "median": 20.2,
+      "mean": 29.5,
+      "within_ball": 22.3
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 16.0,
+      "mean": 24.5,
+      "within_ball": 25.5
+     },
+     "in the air": {
+      "median": 12.1,
+      "mean": 12.5,
+      "within_ball": 35.4
+     },
+     "touched": {
+      "median": 19.3,
+      "mean": 28.7,
+      "within_ball": 22.0
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 7.1,
+      "mean": 14.4,
+      "within_ball": 59.2
+     },
+     "in the air": {
+      "median": 2.3,
+      "mean": 3.1,
+      "within_ball": 98.1
+     },
+     "touched": {
+      "median": 11.3,
+      "mean": 18.3,
+      "within_ball": 45.8
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 5.0,
+      "mean": 11.6,
+      "within_ball": 68.1
+     },
+     "in the air": {
+      "median": 1.9,
+      "mean": 3.1,
+      "within_ball": 94.8
+     },
+     "touched": {
+      "median": 7.3,
+      "mean": 14.5,
+      "within_ball": 58.9
+     }
+    }
+   },
+   "12": {
+    "cases": 3847,
+    "touched": 0.85,
+    "line by frame number": {
+     "all": {
+      "median": 30.3,
+      "mean": 41.4,
+      "within_ball": 11.5
+     },
+     "in the air": {
+      "median": 23.8,
+      "mean": 24.0,
+      "within_ball": 11.8
+     },
+     "touched": {
+      "median": 33.0,
+      "mean": 44.6,
+      "within_ball": 11.5
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 30.0,
+      "mean": 41.1,
+      "within_ball": 11.4
+     },
+     "in the air": {
+      "median": 23.6,
+      "mean": 23.8,
+      "within_ball": 12.5
+     },
+     "touched": {
+      "median": 32.7,
+      "mean": 44.2,
+      "within_ball": 11.2
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 11.8,
+      "mean": 22.5,
+      "within_ball": 45.5
+     },
+     "in the air": {
+      "median": 3.6,
+      "mean": 4.6,
+      "within_ball": 90.4
+     },
+     "touched": {
+      "median": 15.6,
+      "mean": 25.6,
+      "within_ball": 37.4
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 9.4,
+      "mean": 19.9,
+      "within_ball": 51.8
+     },
+     "in the air": {
+      "median": 3.1,
+      "mean": 5.2,
+      "within_ball": 85.5
+     },
+     "touched": {
+      "median": 11.6,
+      "mean": 22.5,
+      "within_ball": 45.7
+     }
+    }
+   }
+  },
+  "live": {
+   "1": {
+    "cases": 4765,
+    "touched": 0.41,
+    "same speed": {
+     "all": {
+      "median": 3.0,
+      "mean": 7.9,
+      "within_ball": 78.1
+     },
+     "in the air": {
+      "median": 2.2,
+      "mean": 2.7,
+      "within_ball": 99.8
+     },
+     "touched": {
+      "median": 11.0,
+      "mean": 15.4,
+      "within_ball": 46.2
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 2.5,
+      "mean": 7.6,
+      "within_ball": 78.3
+     },
+     "in the air": {
+      "median": 1.6,
+      "mean": 2.3,
+      "within_ball": 99.7
+     },
+     "touched": {
+      "median": 10.8,
+      "mean": 15.4,
+      "within_ball": 46.9
+     }
+    }
+   },
+   "2": {
+    "cases": 4663,
+    "touched": 0.47,
+    "same speed": {
+     "all": {
+      "median": 5.6,
+      "mean": 12.4,
+      "within_ball": 69.9
+     },
+     "in the air": {
+      "median": 3.8,
+      "mean": 4.6,
+      "within_ball": 93.0
+     },
+     "touched": {
+      "median": 12.2,
+      "mean": 21.0,
+      "within_ball": 44.1
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 3.7,
+      "mean": 11.6,
+      "within_ball": 71.7
+     },
+     "in the air": {
+      "median": 2.2,
+      "mean": 3.3,
+      "within_ball": 94.9
+     },
+     "touched": {
+      "median": 11.9,
+      "mean": 20.9,
+      "within_ball": 45.8
+     }
+    }
+   },
+   "3": {
+    "cases": 4552,
+    "touched": 0.53,
+    "same speed": {
+     "all": {
+      "median": 8.4,
+      "mean": 17.8,
+      "within_ball": 56.2
+     },
+     "in the air": {
+      "median": 5.7,
+      "mean": 7.0,
+      "within_ball": 76.6
+     },
+     "touched": {
+      "median": 14.4,
+      "mean": 27.3,
+      "within_ball": 38.3
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 5.1,
+      "mean": 16.5,
+      "within_ball": 65.4
+     },
+     "in the air": {
+      "median": 2.9,
+      "mean": 4.5,
+      "within_ball": 89.5
+     },
+     "touched": {
+      "median": 12.8,
+      "mean": 27.1,
+      "within_ball": 44.3
+     }
+    }
+   },
+   "5": {
+    "cases": 4382,
+    "touched": 0.63,
+    "same speed": {
+     "all": {
+      "median": 15.8,
+      "mean": 31.4,
+      "within_ball": 35.9
+     },
+     "in the air": {
+      "median": 10.3,
+      "mean": 13.6,
+      "within_ball": 48.8
+     },
+     "touched": {
+      "median": 21.4,
+      "mean": 41.9,
+      "within_ball": 28.2
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 8.9,
+      "mean": 29.0,
+      "within_ball": 52.6
+     },
+     "in the air": {
+      "median": 4.5,
+      "mean": 7.5,
+      "within_ball": 76.8
+     },
+     "touched": {
+      "median": 17.0,
+      "mean": 41.8,
+      "within_ball": 38.3
+     }
+    }
+   },
+   "8": {
+    "cases": 4135,
+    "touched": 0.74,
+    "same speed": {
+     "all": {
+      "median": 30.3,
+      "mean": 56.1,
+      "within_ball": 22.7
+     },
+     "in the air": {
+      "median": 21.2,
+      "mean": 27.9,
+      "within_ball": 30.2
+     },
+     "touched": {
+      "median": 34.6,
+      "mean": 65.8,
+      "within_ball": 20.1
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 17.2,
+      "mean": 52.8,
+      "within_ball": 37.8
+     },
+     "in the air": {
+      "median": 8.1,
+      "mean": 14.0,
+      "within_ball": 56.3
+     },
+     "touched": {
+      "median": 24.7,
+      "mean": 66.2,
+      "within_ball": 31.4
+     }
+    }
+   },
+   "12": {
+    "cases": 3847,
+    "touched": 0.85,
+    "same speed": {
+     "all": {
+      "median": 54.9,
+      "mean": 96.6,
+      "within_ball": 15.1
+     },
+     "in the air": {
+      "median": 39.0,
+      "mean": 52.9,
+      "within_ball": 20.4
+     },
+     "touched": {
+      "median": 58.6,
+      "mean": 104.4,
+      "within_ball": 14.1
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 34.3,
+      "mean": 94.9,
+      "within_ball": 26.1
+     },
+     "in the air": {
+      "median": 15.0,
+      "mean": 25.6,
+      "within_ball": 39.4
+     },
+     "touched": {
+      "median": 42.2,
+      "mean": 107.3,
+      "within_ball": 23.7
+     }
+    }
+   }
+  },
+  "stated": {
+   "positions": 128901,
+   "inside": 79.9,
+   "limit 5": {
+    "kept": 19.1,
+    "within_ball": 95.3
+   },
+   "limit 10": {
+    "kept": 38.9,
+    "within_ball": 89.7
+   },
+   "limit 20": {
+    "kept": 71.9,
+    "within_ball": 80.1
+   }
+  }
+ },
+ "men": {
+  "after": {
+   "1": {
+    "cases": 2923,
+    "touched": 0.38,
+    "line by frame number": {
+     "all": {
+      "median": 2.6,
+      "mean": 5.1,
+      "within_ball": 86.3
+     },
+     "in the air": {
+      "median": 1.6,
+      "mean": 2.7,
+      "within_ball": 96.2
+     },
+     "touched": {
+      "median": 6.2,
+      "mean": 8.9,
+      "within_ball": 70.2
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 1.4,
+      "mean": 3.5,
+      "within_ball": 92.0
+     },
+     "in the air": {
+      "median": 1.0,
+      "mean": 1.2,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 5.0,
+      "mean": 7.2,
+      "within_ball": 78.9
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 1.7,
+      "mean": 3.6,
+      "within_ball": 91.1
+     },
+     "in the air": {
+      "median": 0.9,
+      "mean": 1.1,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 5.8,
+      "mean": 7.6,
+      "within_ball": 76.6
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 1.2,
+      "mean": 2.9,
+      "within_ball": 93.2
+     },
+     "in the air": {
+      "median": 0.7,
+      "mean": 1.1,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 3.5,
+      "mean": 5.9,
+      "within_ball": 82.2
+     }
+    }
+   },
+   "2": {
+    "cases": 2872,
+    "touched": 0.45,
+    "line by frame number": {
+     "all": {
+      "median": 4.0,
+      "mean": 7.0,
+      "within_ball": 79.4
+     },
+     "in the air": {
+      "median": 2.5,
+      "mean": 3.7,
+      "within_ball": 93.6
+     },
+     "touched": {
+      "median": 7.6,
+      "mean": 11.0,
+      "within_ball": 61.8
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 2.4,
+      "mean": 5.0,
+      "within_ball": 88.1
+     },
+     "in the air": {
+      "median": 1.8,
+      "mean": 2.0,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 5.5,
+      "mean": 8.7,
+      "within_ball": 73.3
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 2.2,
+      "mean": 4.7,
+      "within_ball": 87.2
+     },
+     "in the air": {
+      "median": 1.1,
+      "mean": 1.4,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 6.4,
+      "mean": 8.7,
+      "within_ball": 71.4
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 1.5,
+      "mean": 3.6,
+      "within_ball": 91.2
+     },
+     "in the air": {
+      "median": 0.8,
+      "mean": 1.3,
+      "within_ball": 99.9
+     },
+     "touched": {
+      "median": 3.6,
+      "mean": 6.5,
+      "within_ball": 80.5
+     }
+    }
+   },
+   "3": {
+    "cases": 2841,
+    "touched": 0.51,
+    "line by frame number": {
+     "all": {
+      "median": 5.4,
+      "mean": 9.2,
+      "within_ball": 71.3
+     },
+     "in the air": {
+      "median": 3.6,
+      "mean": 4.8,
+      "within_ball": 90.5
+     },
+     "touched": {
+      "median": 9.4,
+      "mean": 13.5,
+      "within_ball": 52.6
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 3.7,
+      "mean": 7.0,
+      "within_ball": 82.7
+     },
+     "in the air": {
+      "median": 2.8,
+      "mean": 3.0,
+      "within_ball": 99.8
+     },
+     "touched": {
+      "median": 6.5,
+      "mean": 10.8,
+      "within_ball": 66.0
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 2.6,
+      "mean": 5.6,
+      "within_ball": 84.0
+     },
+     "in the air": {
+      "median": 1.2,
+      "mean": 1.6,
+      "within_ball": 100.0
+     },
+     "touched": {
+      "median": 6.7,
+      "mean": 9.4,
+      "within_ball": 68.5
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 1.8,
+      "mean": 4.4,
+      "within_ball": 88.3
+     },
+     "in the air": {
+      "median": 0.9,
+      "mean": 1.5,
+      "within_ball": 99.7
+     },
+     "touched": {
+      "median": 3.9,
+      "mean": 7.2,
+      "within_ball": 77.2
+     }
+    }
+   },
+   "5": {
+    "cases": 2755,
+    "touched": 0.6,
+    "line by frame number": {
+     "all": {
+      "median": 8.1,
+      "mean": 13.8,
+      "within_ball": 58.2
+     },
+     "in the air": {
+      "median": 5.7,
+      "mean": 6.8,
+      "within_ball": 82.1
+     },
+     "touched": {
+      "median": 12.3,
+      "mean": 18.6,
+      "within_ball": 42.0
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 7.3,
+      "mean": 12.6,
+      "within_ball": 65.8
+     },
+     "in the air": {
+      "median": 5.5,
+      "mean": 5.9,
+      "within_ball": 92.3
+     },
+     "touched": {
+      "median": 10.5,
+      "mean": 17.1,
+      "within_ball": 47.9
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 3.9,
+      "mean": 8.1,
+      "within_ball": 75.1
+     },
+     "in the air": {
+      "median": 1.7,
+      "mean": 2.2,
+      "within_ball": 99.8
+     },
+     "touched": {
+      "median": 8.1,
+      "mean": 12.1,
+      "within_ball": 58.6
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 2.7,
+      "mean": 6.2,
+      "within_ball": 82.6
+     },
+     "in the air": {
+      "median": 1.3,
+      "mean": 2.1,
+      "within_ball": 98.2
+     },
+     "touched": {
+      "median": 4.8,
+      "mean": 8.9,
+      "within_ball": 72.2
+     }
+    }
+   },
+   "8": {
+    "cases": 2631,
+    "touched": 0.71,
+    "line by frame number": {
+     "all": {
+      "median": 15.4,
+      "mean": 23.4,
+      "within_ball": 28.2
+     },
+     "in the air": {
+      "median": 11.7,
+      "mean": 12.2,
+      "within_ball": 39.4
+     },
+     "touched": {
+      "median": 19.3,
+      "mean": 27.9,
+      "within_ball": 23.8
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 15.0,
+      "mean": 22.8,
+      "within_ball": 28.5
+     },
+     "in the air": {
+      "median": 11.5,
+      "mean": 11.8,
+      "within_ball": 39.9
+     },
+     "touched": {
+      "median": 18.4,
+      "mean": 27.2,
+      "within_ball": 24.0
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 6.4,
+      "mean": 13.1,
+      "within_ball": 62.2
+     },
+     "in the air": {
+      "median": 2.3,
+      "mean": 3.1,
+      "within_ball": 97.3
+     },
+     "touched": {
+      "median": 10.6,
+      "mean": 17.1,
+      "within_ball": 48.1
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 4.8,
+      "mean": 10.7,
+      "within_ball": 70.3
+     },
+     "in the air": {
+      "median": 1.9,
+      "mean": 3.3,
+      "within_ball": 94.0
+     },
+     "touched": {
+      "median": 7.0,
+      "mean": 13.7,
+      "within_ball": 60.8
+     }
+    }
+   },
+   "12": {
+    "cases": 2480,
+    "touched": 0.82,
+    "line by frame number": {
+     "all": {
+      "median": 28.3,
+      "mean": 38.7,
+      "within_ball": 13.8
+     },
+     "in the air": {
+      "median": 22.2,
+      "mean": 22.1,
+      "within_ball": 18.7
+     },
+     "touched": {
+      "median": 31.2,
+      "mean": 42.3,
+      "within_ball": 12.7
+     }
+    },
+    "straight line": {
+     "all": {
+      "median": 28.1,
+      "mean": 38.4,
+      "within_ball": 13.6
+     },
+     "in the air": {
+      "median": 22.1,
+      "mean": 22.0,
+      "within_ball": 18.4
+     },
+     "touched": {
+      "median": 30.9,
+      "mean": 42.0,
+      "within_ball": 12.5
+     }
+    },
+    "smooth curve": {
+     "all": {
+      "median": 10.9,
+      "mean": 20.9,
+      "within_ball": 47.6
+     },
+     "in the air": {
+      "median": 3.5,
+      "mean": 4.5,
+      "within_ball": 90.8
+     },
+     "touched": {
+      "median": 14.7,
+      "mean": 24.5,
+      "within_ball": 38.3
+     }
+    },
+    "flights": {
+     "all": {
+      "median": 8.6,
+      "mean": 18.5,
+      "within_ball": 54.1
+     },
+     "in the air": {
+      "median": 3.0,
+      "mean": 5.2,
+      "within_ball": 85.7
+     },
+     "touched": {
+      "median": 11.0,
+      "mean": 21.4,
+      "within_ball": 47.2
+     }
+    }
+   }
+  },
+  "live": {
+   "1": {
+    "cases": 2923,
+    "touched": 0.38,
+    "same speed": {
+     "all": {
+      "median": 3.0,
+      "mean": 7.0,
+      "within_ball": 80.5
+     },
+     "in the air": {
+      "median": 2.2,
+      "mean": 2.7,
+      "within_ball": 99.7
+     },
+     "touched": {
+      "median": 10.3,
+      "mean": 14.1,
+      "within_ball": 49.2
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 2.6,
+      "mean": 6.9,
+      "within_ball": 80.2
+     },
+     "in the air": {
+      "median": 1.6,
+      "mean": 2.4,
+      "within_ball": 99.3
+     },
+     "touched": {
+      "median": 10.2,
+      "mean": 14.2,
+      "within_ball": 49.1
+     }
+    }
+   },
+   "2": {
+    "cases": 2872,
+    "touched": 0.45,
+    "same speed": {
+     "all": {
+      "median": 5.3,
+      "mean": 11.2,
+      "within_ball": 71.3
+     },
+     "in the air": {
+      "median": 3.7,
+      "mean": 4.5,
+      "within_ball": 92.4
+     },
+     "touched": {
+      "median": 11.6,
+      "mean": 19.5,
+      "within_ball": 45.2
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 3.6,
+      "mean": 10.6,
+      "within_ball": 73.0
+     },
+     "in the air": {
+      "median": 2.2,
+      "mean": 3.4,
+      "within_ball": 94.3
+     },
+     "touched": {
+      "median": 10.9,
+      "mean": 19.5,
+      "within_ball": 46.7
+     }
+    }
+   },
+   "3": {
+    "cases": 2841,
+    "touched": 0.51,
+    "same speed": {
+     "all": {
+      "median": 8.0,
+      "mean": 16.2,
+      "within_ball": 58.2
+     },
+     "in the air": {
+      "median": 5.4,
+      "mean": 6.9,
+      "within_ball": 77.5
+     },
+     "touched": {
+      "median": 13.5,
+      "mean": 25.3,
+      "within_ball": 39.5
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 5.0,
+      "mean": 15.0,
+      "within_ball": 66.6
+     },
+     "in the air": {
+      "median": 2.9,
+      "mean": 4.6,
+      "within_ball": 89.0
+     },
+     "touched": {
+      "median": 12.0,
+      "mean": 25.1,
+      "within_ball": 44.8
+     }
+    }
+   },
+   "5": {
+    "cases": 2755,
+    "touched": 0.6,
+    "same speed": {
+     "all": {
+      "median": 14.6,
+      "mean": 28.7,
+      "within_ball": 37.9
+     },
+     "in the air": {
+      "median": 9.9,
+      "mean": 13.2,
+      "within_ball": 50.3
+     },
+     "touched": {
+      "median": 19.9,
+      "mean": 39.1,
+      "within_ball": 29.5
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 8.6,
+      "mean": 26.4,
+      "within_ball": 54.0
+     },
+     "in the air": {
+      "median": 4.6,
+      "mean": 7.7,
+      "within_ball": 76.1
+     },
+     "touched": {
+      "median": 15.9,
+      "mean": 39.0,
+      "within_ball": 39.1
+     }
+    }
+   },
+   "8": {
+    "cases": 2631,
+    "touched": 0.71,
+    "same speed": {
+     "all": {
+      "median": 27.7,
+      "mean": 52.2,
+      "within_ball": 24.6
+     },
+     "in the air": {
+      "median": 19.2,
+      "mean": 26.2,
+      "within_ball": 33.4
+     },
+     "touched": {
+      "median": 32.8,
+      "mean": 62.6,
+      "within_ball": 21.0
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 16.0,
+      "mean": 49.0,
+      "within_ball": 38.9
+     },
+     "in the air": {
+      "median": 7.8,
+      "mean": 13.9,
+      "within_ball": 57.8
+     },
+     "touched": {
+      "median": 24.5,
+      "mean": 63.2,
+      "within_ball": 31.3
+     }
+    }
+   },
+   "12": {
+    "cases": 2480,
+    "touched": 0.82,
+    "same speed": {
+     "all": {
+      "median": 49.8,
+      "mean": 88.8,
+      "within_ball": 16.7
+     },
+     "in the air": {
+      "median": 33.3,
+      "mean": 48.1,
+      "within_ball": 24.5
+     },
+     "touched": {
+      "median": 55.1,
+      "mean": 97.5,
+      "within_ball": 15.0
+     }
+    },
+    "flight": {
+     "all": {
+      "median": 31.8,
+      "mean": 87.1,
+      "within_ball": 27.3
+     },
+     "in the air": {
+      "median": 12.8,
+      "mean": 23.5,
+      "within_ball": 43.2
+     },
+     "touched": {
+      "median": 41.8,
+      "mean": 100.9,
+      "within_ball": 23.8
+     }
+    }
+   }
+  },
+  "stated": {
+   "positions": 81773,
+   "inside": 80.6,
+   "limit 5": {
+    "kept": 20.2,
+    "within_ball": 95.2
+   },
+   "limit 10": {
+    "kept": 40.7,
+    "within_ball": 90.4
+   },
+   "limit 20": {
+    "kept": 73.6,
+    "within_ball": 81.6
+   }
+  }
+ }
+}
